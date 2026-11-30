@@ -1,0 +1,8 @@
+{
+  "url": "https://huggingface.co/api/datasets/soodoku/pai?expand%5B%5D=downloadsAllTime",
+  "fetched_at": "2026-11-30T21:27:38.138423+00:00",
+  "sha256": "f83d6b963636e3f7d1081b14817970ad528ad41400873fa03de92376a4ac5682",
+  "content_type": "application/json; charset=utf-8",
+  "server_date": "Mon, 30 Nov 2026 21:27:38 GMT",
+  "body": "{\"_id\":\"6a9afcabc829e2f3db3efc7f\",\"id\":\"soodoku/pai\",\"downloadsAllTime\":486}"
+}

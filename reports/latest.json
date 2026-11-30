@@ -1,27 +1,27 @@
 {
-  "started_at": "2026-11-23T20:15:38.166337+00:00",
-  "finished_at": "2026-11-23T20:16:07.676964+00:00",
+  "started_at": "2026-11-30T21:27:14.852677+00:00",
+  "finished_at": "2026-11-30T21:27:46.980838+00:00",
   "complete": true,
-  "total_downloads": 124127,
-  "observed_downloads": 124127,
+  "total_downloads": 125548,
+  "observed_downloads": 125548,
   "subtotals": {
     "dataverse": {
       "datasets": 89,
       "counted": 89,
       "complete": true,
-      "observed_downloads": 120513
+      "observed_downloads": 121697
     },
     "zenodo": {
       "datasets": 7,
       "counted": 7,
       "complete": true,
-      "observed_downloads": 2139
+      "observed_downloads": 2309
     },
     "huggingface": {
       "datasets": 3,
       "counted": 3,
       "complete": true,
-      "observed_downloads": 1475
+      "observed_downloads": 1542
     }
   },
   "datasets": [
@@ -33,10 +33,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2F0IUQO1",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F0IUQO1",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 445,
+      "downloads": 454,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:38.460850+00:00",
-      "response_sha256": "f37878b39547b9ee20729a8c6265313ee0d85da5a92920f24702b52e13f3f850"
+      "fetched_at": "2026-11-30T21:27:15.139936+00:00",
+      "response_sha256": "c82ef692eec8996884fece8f516ab56f15dfd24ce4e4732edf39dcc2d085c451"
     },
     {
       "source": "dataverse",
@@ -48,7 +48,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 847,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:38.712218+00:00",
+      "fetched_at": "2026-11-30T21:27:15.465860+00:00",
       "response_sha256": "10c5327df92cd1a7b69d42ae263e9db4496b94acec01f8500ee44a0cb406f8bf"
     },
     {
@@ -61,7 +61,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 79,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:38.958021+00:00",
+      "fetched_at": "2026-11-30T21:27:15.729334+00:00",
       "response_sha256": "0db67d5a511e0378e77de02462a5bd3f530f1e8c0d8c8a9a426c27abf614404e"
     },
     {
@@ -74,7 +74,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 73,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:39.148856+00:00",
+      "fetched_at": "2026-11-30T21:27:15.960414+00:00",
       "response_sha256": "24efc073a7980cc9ccbc6a90a0efa6b44a0bc80653f15e228f1866349c0d9eb5"
     },
     {
@@ -85,10 +85,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2F2JXAYZ",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F2JXAYZ",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 45,
+      "downloads": 46,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:39.435211+00:00",
-      "response_sha256": "449262ab6e9d283ea1f832851c4be8c05d3a7cdbaab56cc5bd40418f7c2414be"
+      "fetched_at": "2026-11-30T21:27:16.205798+00:00",
+      "response_sha256": "4750d493e9cab20b839792823f906cd8ccb52a783c80add93a559b2cf4e64931"
     },
     {
       "source": "dataverse",
@@ -100,7 +100,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 16,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:39.666426+00:00",
+      "fetched_at": "2026-11-30T21:27:16.468711+00:00",
       "response_sha256": "dc07fd8b6bab393a863ec6b087c671b3381e5c799fc82f6757f94bd8bb6a5aa2"
     },
     {
@@ -111,10 +111,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2F4JXJWI",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F4JXJWI",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 1274,
+      "downloads": 1276,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:39.951207+00:00",
-      "response_sha256": "fb0b7973cc6cc0e2782fb8150dd58539c8051159e090065ecb4f3a24c6bf340f"
+      "fetched_at": "2026-11-30T21:27:16.765220+00:00",
+      "response_sha256": "48a225f13cee32d152aad990d83aabc927b40fad454316901be4b95ee823bac0"
     },
     {
       "source": "dataverse",
@@ -126,7 +126,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 38,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:40.198174+00:00",
+      "fetched_at": "2026-11-30T21:27:17.037542+00:00",
       "response_sha256": "38632066a3db3b3a85c72d6f9b253877eb4fe9933aa08907951051de6e3ac47a"
     },
     {
@@ -137,10 +137,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2F6YPB5C",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F6YPB5C",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 280,
+      "downloads": 282,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:40.513878+00:00",
-      "response_sha256": "a0b54d748b54616d1d7c5d647c70812893561749bae14183e867ad9de4c96350"
+      "fetched_at": "2026-11-30T21:27:17.301828+00:00",
+      "response_sha256": "9733a407ca8a0530f0213dada1d0ee44d1d8cc59395ef39f14b3d2fe2e962966"
     },
     {
       "source": "dataverse",
@@ -152,7 +152,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 250,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:40.735683+00:00",
+      "fetched_at": "2026-11-30T21:27:17.552576+00:00",
       "response_sha256": "912139ed2124fabe82100a8d1484422b9627251299c06131e306969825c9a5a6"
     },
     {
@@ -165,7 +165,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 171,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:40.931722+00:00",
+      "fetched_at": "2026-11-30T21:27:17.798372+00:00",
       "response_sha256": "a850d722e6764646d8a5be5aaa5886622e17a929c2b1ce45aacb69f86edaedf9"
     },
     {
@@ -176,10 +176,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FBFHA9V",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FBFHA9V",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 612,
+      "downloads": 616,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:41.162683+00:00",
-      "response_sha256": "295d62176944cdbda224c76ff602eae4a3ea2d711764b41d8ab54de412533362"
+      "fetched_at": "2026-11-30T21:27:18.057402+00:00",
+      "response_sha256": "3354991e244870f6b1d3e4242c8a22b08b5800c960d575c8470d77b950978fcd"
     },
     {
       "source": "dataverse",
@@ -191,7 +191,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 71,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:41.362533+00:00",
+      "fetched_at": "2026-11-30T21:27:18.278076+00:00",
       "response_sha256": "6490101602a47d6658f9b35ae877f7e93d7d5f75e93d471b3b0b866d15a0f5ef"
     },
     {
@@ -204,7 +204,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 145,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:41.625830+00:00",
+      "fetched_at": "2026-11-30T21:27:18.522276+00:00",
       "response_sha256": "582d71a97cf9e51704463cc72c5fc766147c6433ac7700f8df95092497e4df29"
     },
     {
@@ -217,7 +217,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 92,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:41.822606+00:00",
+      "fetched_at": "2026-11-30T21:27:18.768684+00:00",
       "response_sha256": "8bbafa1bdfd2ddbd2336fbef37b5694659b4baf07a1ea556d2d74c70626bd8e3"
     },
     {
@@ -230,7 +230,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 19,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:42.024837+00:00",
+      "fetched_at": "2026-11-30T21:27:18.982478+00:00",
       "response_sha256": "94b47026183e9b75e62eb91f9abfc19c04a07764768731d7cf41ef4d53b2d8fd"
     },
     {
@@ -241,10 +241,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FCLMQ8E",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FCLMQ8E",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 3304,
+      "downloads": 3342,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:42.313903+00:00",
-      "response_sha256": "68276b10c8715a93baefdf7a5c3b64b6ce29b64da3b54dd534bf32fd45b9186b"
+      "fetched_at": "2026-11-30T21:27:19.286527+00:00",
+      "response_sha256": "77ee27ef15d1496fa7f283a69a983cf5d5d6a64efc86533f216390a7ef1ddd35"
     },
     {
       "source": "dataverse",
@@ -256,7 +256,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 75,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:42.593488+00:00",
+      "fetched_at": "2026-11-30T21:27:19.516093+00:00",
       "response_sha256": "823b00e671508c5e768f0db6dd53f562bc5af492498f094fc02edc42bb3ab434"
     },
     {
@@ -269,7 +269,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 819,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:42.924314+00:00",
+      "fetched_at": "2026-11-30T21:27:19.781441+00:00",
       "response_sha256": "f1a0ef76e9885ebee009b9d381da2a44e635f03cc5c7c369ee575a8407193698"
     },
     {
@@ -280,10 +280,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FDXSNFA",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FDXSNFA",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 387,
+      "downloads": 393,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:43.141558+00:00",
-      "response_sha256": "554f86a3abc6839863ee79dd75f03aacdfdb923c2e17917a2c96eeb11567ef90"
+      "fetched_at": "2026-11-30T21:27:20.001975+00:00",
+      "response_sha256": "90fbf1739ad1397bb32e73991e056dace24a3f24d9a4041bd25b13b08eedfb58"
     },
     {
       "source": "dataverse",
@@ -293,10 +293,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FE0ZFAJ",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FE0ZFAJ",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 850,
+      "downloads": 878,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:43.381543+00:00",
-      "response_sha256": "aee8e112943a1b26fd48b7ff02d6bd42387204169ac64449c08a722253742cdb"
+      "fetched_at": "2026-11-30T21:27:20.280463+00:00",
+      "response_sha256": "22b490922945bf80f814d76981ad751476aa0444bf94aaa882135b43a34fa146"
     },
     {
       "source": "dataverse",
@@ -308,7 +308,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 441,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:43.603913+00:00",
+      "fetched_at": "2026-11-30T21:27:20.512569+00:00",
       "response_sha256": "d52edddd14e935e895c890fea5d453b1bd792d65ba63f520ee9794b8feddb79d"
     },
     {
@@ -319,10 +319,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FFRUKWS",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FFRUKWS",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 78,
+      "downloads": 79,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:43.818349+00:00",
-      "response_sha256": "2b148ad6cfb8707c880bd132225db4b9328202ee4b18b2cafa8471983d8c81d0"
+      "fetched_at": "2026-11-30T21:27:20.744231+00:00",
+      "response_sha256": "62c910c9b8c47bec5751a0330541f19a522f968655e50f087c7d70ca6a740a7d"
     },
     {
       "source": "dataverse",
@@ -332,10 +332,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FFUC2AH",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FFUC2AH",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 149,
+      "downloads": 152,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:44.024415+00:00",
-      "response_sha256": "533ced7a73e72a2efd0099469db442591dce5a48d12477d3735fa2e319fd9a3c"
+      "fetched_at": "2026-11-30T21:27:21.000014+00:00",
+      "response_sha256": "a0e6698670909e899bec33449fd9cc8b0c3d6713e1458174945569b4c9bd0f3a"
     },
     {
       "source": "dataverse",
@@ -345,10 +345,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FGFSVY8",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FGFSVY8",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 322,
+      "downloads": 324,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:44.292445+00:00",
-      "response_sha256": "1d0fc62e0a455da9030c2df7fcef9f867f696311fc8cc33faa54962e0fca0772"
+      "fetched_at": "2026-11-30T21:27:21.224426+00:00",
+      "response_sha256": "4daa3c278bc59abc58745c0f3e41f80173d3a35c44af41fd7cf49992cc68775d"
     },
     {
       "source": "dataverse",
@@ -358,10 +358,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FGJFDNC",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FGJFDNC",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 657,
+      "downloads": 661,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:44.496468+00:00",
-      "response_sha256": "7dc9720551635e050ebbfdb3f2d2600bdb2196a73460813a7393ba08cc471fd6"
+      "fetched_at": "2026-11-30T21:27:21.461497+00:00",
+      "response_sha256": "73e1cc7596f92d6b57495bdd2c40b75997f8bc92a34bf5dac23424093c6e7315"
     },
     {
       "source": "dataverse",
@@ -373,7 +373,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 24,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:44.709923+00:00",
+      "fetched_at": "2026-11-30T21:27:21.702600+00:00",
       "response_sha256": "1276c4a55382482e03f03a1bc8e44e7e3b6a52696bfcc2c33d8ec8492a361eb2"
     },
     {
@@ -386,7 +386,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 297,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:44.925205+00:00",
+      "fetched_at": "2026-11-30T21:27:21.927741+00:00",
       "response_sha256": "5a4b9a9aed14016b59334102632fed7c10cf3fa3aee1598bb3688ddc68881e38"
     },
     {
@@ -399,7 +399,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 17,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:45.138242+00:00",
+      "fetched_at": "2026-11-30T21:27:22.151982+00:00",
       "response_sha256": "56e0196faa8a3fac146bf6c2d9c081db8813eea85845d629e15eea38e36ae775"
     },
     {
@@ -412,7 +412,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 57,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:45.334781+00:00",
+      "fetched_at": "2026-11-30T21:27:22.367213+00:00",
       "response_sha256": "0cfab80536749be7ce7e7c5cdfaf83b6632b979016da997f3a9b1373b7bc8fa3"
     },
     {
@@ -423,10 +423,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FHUGWOM",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FHUGWOM",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 49,
+      "downloads": 50,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:45.570856+00:00",
-      "response_sha256": "33ae7cd233cd433e138e69d100f0efd4d4b912681f4a4ac70de123877fbf9f74"
+      "fetched_at": "2026-11-30T21:27:22.580003+00:00",
+      "response_sha256": "55a68b309de8a22e73e477476f5b5f6dc163ed6c04f32989c8a662802a675791"
     },
     {
       "source": "dataverse",
@@ -436,10 +436,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FHZHVCU",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FHZHVCU",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 122,
+      "downloads": 123,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:45.802926+00:00",
-      "response_sha256": "7e424e30078e2064973086653dfdde19831c9cc88d8e262ca40e95ac783897e3"
+      "fetched_at": "2026-11-30T21:27:22.874206+00:00",
+      "response_sha256": "ed9f87c8c759326c09fa4994bc72d6a75560d0522635856fb38f11374de1048a"
     },
     {
       "source": "dataverse",
@@ -451,7 +451,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 162,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:46.000413+00:00",
+      "fetched_at": "2026-11-30T21:27:23.092414+00:00",
       "response_sha256": "a0ab1e4fe3a633d12fec92a07ebe264977d2c66d95f3f55c8f50ca030c7309ba"
     },
     {
@@ -464,7 +464,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 28,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:46.279342+00:00",
+      "fetched_at": "2026-11-30T21:27:23.335292+00:00",
       "response_sha256": "c76cf918191f020876c5c40cc270f3114271fe3b59877eab504397dbc570e188"
     },
     {
@@ -475,10 +475,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FISDPJU",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FISDPJU",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 881,
+      "downloads": 884,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:46.479956+00:00",
-      "response_sha256": "7e7bb0c5d6f3738286835d49859b1286ffec7dfcf2acb804e86bfc04ac465efb"
+      "fetched_at": "2026-11-30T21:27:23.579992+00:00",
+      "response_sha256": "0522bcff0e0031dc3de55b8dc0493c7e1903578a33e2ee9fdee7a5fb2720460b"
     },
     {
       "source": "dataverse",
@@ -490,7 +490,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 28468,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:46.691759+00:00",
+      "fetched_at": "2026-11-30T21:27:23.991895+00:00",
       "response_sha256": "5af50ea5956aa4b9274eeaea590dea4a755695dc5895830259c7ac9e231a425b"
     },
     {
@@ -501,10 +501,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FJ7DU18",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FJ7DU18",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 70,
+      "downloads": 72,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:46.908949+00:00",
-      "response_sha256": "1bffad7019f84b204a70313831c0133930e0c34a2ee3bb42541056c40814a2cc"
+      "fetched_at": "2026-11-30T21:27:24.237468+00:00",
+      "response_sha256": "9955e266f96ae6c7398bec9ab8c5577b529fb8e35c5725c0ae0fe64b52ed5133"
     },
     {
       "source": "dataverse",
@@ -514,10 +514,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FJKOH3E",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FJKOH3E",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 65,
+      "downloads": 66,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:47.123222+00:00",
-      "response_sha256": "c28d3f46848f2558dbef89bc62c239f44349c29e725c86adaf824d9a70b3e3c6"
+      "fetched_at": "2026-11-30T21:27:24.464298+00:00",
+      "response_sha256": "7c92d88dff1cb6fd0c7df10a73d36956e61966f7b41c984dc2314b3f4eed0b48"
     },
     {
       "source": "dataverse",
@@ -527,10 +527,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FJWJ11C",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FJWJ11C",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 22,
+      "downloads": 24,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:47.333792+00:00",
-      "response_sha256": "d4a855357ac914e786a55dd819485c293b79e7df19f4a803f6987271fa4a801f"
+      "fetched_at": "2026-11-30T21:27:24.733253+00:00",
+      "response_sha256": "ad01ccf97a99da71d61b7ddf3c4b02181cfc593bcca98d9c1a395a7736de0ce5"
     },
     {
       "source": "dataverse",
@@ -540,10 +540,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FKA3TS8",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FKA3TS8",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 282,
+      "downloads": 291,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:47.536782+00:00",
-      "response_sha256": "50b6383d0fb9272414c74408664fbd707edd54af761f7385e219ba0c0d9770fb"
+      "fetched_at": "2026-11-30T21:27:24.989589+00:00",
+      "response_sha256": "0bc9f5feb65468c548188f5cfdfd0965ba803e31e85cf22dc5cee8aac038b4ee"
     },
     {
       "source": "dataverse",
@@ -555,7 +555,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 204,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:47.760624+00:00",
+      "fetched_at": "2026-11-30T21:27:25.233507+00:00",
       "response_sha256": "549e17cf253203781909c168fc94c6c4bbdcf5c5cc902cec264ef63f4a91476b"
     },
     {
@@ -566,10 +566,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FKF1LAK",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FKF1LAK",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 1337,
+      "downloads": 1404,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:48.004164+00:00",
-      "response_sha256": "69d6068d735a0ce2be420a4f74b3d66d14a8cf4a928db56263adb658b4744629"
+      "fetched_at": "2026-11-30T21:27:25.581567+00:00",
+      "response_sha256": "780d17107db293713f2df6ebea2581a08e9be734cabc9b863075204c52621a6a"
     },
     {
       "source": "dataverse",
@@ -579,10 +579,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FKNN0GL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FKNN0GL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 45,
+      "downloads": 47,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:48.216420+00:00",
-      "response_sha256": "d67f807dfe9cb7b33bc3ef7b31b72aaf7590c17a9d3819e98f92a5625a7599fa"
+      "fetched_at": "2026-11-30T21:27:25.804713+00:00",
+      "response_sha256": "096548b45060d84b5bb700fb652b53f75f1b9c41ebb7c8692076389f3559d601"
     },
     {
       "source": "dataverse",
@@ -592,10 +592,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FL3HN0K",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FL3HN0K",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 105,
+      "downloads": 110,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:48.415603+00:00",
-      "response_sha256": "a1c02b2680099a97c7d495809eaf4b1ae1137b565f00bc56ded618325245a121"
+      "fetched_at": "2026-11-30T21:27:26.041354+00:00",
+      "response_sha256": "d712603b58338f5a484f9c0f8a1df78de1fa731fd9bb3e793e5af39063acf7a8"
     },
     {
       "source": "dataverse",
@@ -605,10 +605,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FLAYKAA",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FLAYKAA",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 652,
+      "downloads": 660,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:48.655997+00:00",
-      "response_sha256": "b3cdd67a59ebc93220f5cf49afff0e4e37f1a2d4213fa263bb40456531463e75"
+      "fetched_at": "2026-11-30T21:27:26.316981+00:00",
+      "response_sha256": "f8a722fe3ec6218d7250285bffc01bac2f2a5cdc8388c006ad71ee38e6ee4820"
     },
     {
       "source": "dataverse",
@@ -620,7 +620,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 8922,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:48.866272+00:00",
+      "fetched_at": "2026-11-30T21:27:26.575283+00:00",
       "response_sha256": "bc0fb8bed87b3845cbc01fffd30a3eeef5179b8122cb9c8888a57f109001b2e7"
     },
     {
@@ -631,10 +631,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FM5K7VR",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FM5K7VR",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 10940,
+      "downloads": 10968,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:49.133932+00:00",
-      "response_sha256": "c245168b33b167ecf15da62205e83bdd4d5107f8bab7925ce13ab1e17de1f471"
+      "fetched_at": "2026-11-30T21:27:26.871832+00:00",
+      "response_sha256": "7d9656b2f54af13b7f9885be3d80ab7f897690bfea468fc191b3a6db0d5e687b"
     },
     {
       "source": "dataverse",
@@ -644,10 +644,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FMNDSVD",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FMNDSVD",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 3159,
+      "downloads": 3163,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:49.334738+00:00",
-      "response_sha256": "eb59144aa5119dc4d662c11ef16d49111d2672f5067f1b9d9ef3812a28ef417c"
+      "fetched_at": "2026-11-30T21:27:27.149669+00:00",
+      "response_sha256": "3fb676653197ddae0c3b4658aa5253adaf1b986599c83d6ca27e02e397553be9"
     },
     {
       "source": "dataverse",
@@ -659,7 +659,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 9,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:49.556302+00:00",
+      "fetched_at": "2026-11-30T21:27:27.372547+00:00",
       "response_sha256": "8723cbea07dbf1163ee2cb5bd5bca53444e5c01383a3c0d1409c09e71d8d71f2"
     },
     {
@@ -672,7 +672,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 3317,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:49.774377+00:00",
+      "fetched_at": "2026-11-30T21:27:27.653715+00:00",
       "response_sha256": "4af5806835e3dcbcbac237cba25fac62c6cccefb1918053d93cad0058ed10111"
     },
     {
@@ -685,7 +685,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 34,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:49.989003+00:00",
+      "fetched_at": "2026-11-30T21:27:27.883246+00:00",
       "response_sha256": "eee587977711c8d00e0d7c7973e0455fbf9c4a1adbbfcdaf753f4dd27aa3fbfd"
     },
     {
@@ -698,7 +698,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 28,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:50.203337+00:00",
+      "fetched_at": "2026-11-30T21:27:28.084711+00:00",
       "response_sha256": "20bff571b2da4033dad74e577c6befbac58496a6741d1b617510f794b3fe1b4c"
     },
     {
@@ -709,10 +709,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FNKHAKM",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FNKHAKM",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 2121,
+      "downloads": 2169,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:50.452919+00:00",
-      "response_sha256": "4e0b0f33607b9d6080b5a1398147dc2fb610836ab18932df0cf21f762efffb0e"
+      "fetched_at": "2026-11-30T21:27:28.357112+00:00",
+      "response_sha256": "a96d0ab5fc99efd3e69af6bb55cfab01ecb4322a07628b9733b35126140ed03a"
     },
     {
       "source": "dataverse",
@@ -722,10 +722,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FNRY5OP",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FNRY5OP",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 85,
+      "downloads": 86,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:50.655691+00:00",
-      "response_sha256": "5364034ff01c4440270601a7c3a04dbf86681b47f7027ed397830b27af4e02b8"
+      "fetched_at": "2026-11-30T21:27:28.572631+00:00",
+      "response_sha256": "8659d595bf853eff70ffc6d1ecaf350e0ce38a79456610f11f0a79b1bf3f8800"
     },
     {
       "source": "dataverse",
@@ -737,7 +737,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 4,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:50.862001+00:00",
+      "fetched_at": "2026-11-30T21:27:28.794561+00:00",
       "response_sha256": "708530fb8f4f34263c1e960d4753b4aaab1ee19b4055ddfe215d6aaddc384e8c"
     },
     {
@@ -748,10 +748,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FNZPPJM",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FNZPPJM",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 135,
+      "downloads": 142,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:51.071288+00:00",
-      "response_sha256": "70ca55a7a536fdf260fa7c810e5624b17e8edf0ff1f7318e0b343936e2a9f8c1"
+      "fetched_at": "2026-11-30T21:27:29.010921+00:00",
+      "response_sha256": "7ee4342eec746fb3352f00e039050fcb94bbbea6c5d65d7f97e22fab3122b8dd"
     },
     {
       "source": "dataverse",
@@ -761,10 +761,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FO4SNFL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FO4SNFL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 269,
+      "downloads": 272,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:51.301812+00:00",
-      "response_sha256": "0cac4fdc8cefeee6e5f5e9d4b93b05b29006fd9b9666e5212e771fff42e90cbb"
+      "fetched_at": "2026-11-30T21:27:29.240381+00:00",
+      "response_sha256": "1893b5b223fa36bbdc1c4a370189945880102e3ae65d9be914e984e2a30f3f27"
     },
     {
       "source": "dataverse",
@@ -774,10 +774,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FO9NKCF",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FO9NKCF",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 75,
+      "downloads": 77,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:51.519751+00:00",
-      "response_sha256": "c9de4c95a52e9f7044c852519b91001189af18b7cda9ce83f2435cbcb636c0a8"
+      "fetched_at": "2026-11-30T21:27:29.493853+00:00",
+      "response_sha256": "fd9ba248d167744fbe6b852d7298501b3139b53c428ec925a7db337758bbe325"
     },
     {
       "source": "dataverse",
@@ -787,10 +787,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FOAJJHI",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FOAJJHI",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 3814,
+      "downloads": 3816,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:51.855459+00:00",
-      "response_sha256": "9531c82e65f0e7331b9aa45630e0a94d901907a889715042132db17e8a2cb112"
+      "fetched_at": "2026-11-30T21:27:29.914134+00:00",
+      "response_sha256": "86b11780e9673ee1d22c900b3ff5acc85d37421ec76bd065e14508732a4eb71c"
     },
     {
       "source": "dataverse",
@@ -802,7 +802,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 525,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:52.127265+00:00",
+      "fetched_at": "2026-11-30T21:27:30.218889+00:00",
       "response_sha256": "021eef7a98dd60bc467832080a174395b031a6fba10043bb9444c0958fb98c8c"
     },
     {
@@ -813,10 +813,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FOMV93V",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FOMV93V",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 6177,
+      "downloads": 6179,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:52.356255+00:00",
-      "response_sha256": "ef58a28391ce8afaddfd19c2bb7154f8c2bf2528d6ffca48ab8dd7fb964708ee"
+      "fetched_at": "2026-11-30T21:27:30.518340+00:00",
+      "response_sha256": "b91c742d36e8b651b497e52f4cbf92dacb9bfed1d0ebf919041e4e4f16bc286a"
     },
     {
       "source": "dataverse",
@@ -826,10 +826,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FOTJMYQ",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FOTJMYQ",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 165,
+      "downloads": 192,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:52.587033+00:00",
-      "response_sha256": "9cccc8c0907a359fbaa3ab538f550f53158fd5f5a77880976c5d3fe42e53d634"
+      "fetched_at": "2026-11-30T21:27:30.742627+00:00",
+      "response_sha256": "e57e47e5c14f30e6dd5468de052dd13ef70adce4082ce5dd12ed203cb3826b35"
     },
     {
       "source": "dataverse",
@@ -839,10 +839,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FPQZVCO",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FPQZVCO",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 27,
+      "downloads": 29,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:52.801433+00:00",
-      "response_sha256": "d61b50cfd18ef641eb97e5e5bb69dbb1426fafd3d4d8a631465fb87de8a0b146"
+      "fetched_at": "2026-11-30T21:27:30.985563+00:00",
+      "response_sha256": "2d4e4c93f23967168b41d01001912407fba0d3cdcc40a226f9aa9e306b5caaea"
     },
     {
       "source": "dataverse",
@@ -852,10 +852,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FQ2KIES",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FQ2KIES",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 708,
+      "downloads": 737,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:53.010968+00:00",
-      "response_sha256": "72af8397a32d09a9f1f2d815b8f4c5b9bd894430f58511c00c8b7b326ee344d1"
+      "fetched_at": "2026-11-30T21:27:31.208749+00:00",
+      "response_sha256": "72d6198714e82ec7ccfc24227e2dc02c39683281f2e703672c9d422d383cee45"
     },
     {
       "source": "dataverse",
@@ -865,10 +865,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FQLRNAL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FQLRNAL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 2798,
+      "downloads": 2808,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:53.247782+00:00",
-      "response_sha256": "1be37996f2849e8cab70a62a8dfec32a9865235d58e59e3745dd770f9518d290"
+      "fetched_at": "2026-11-30T21:27:31.470897+00:00",
+      "response_sha256": "8cd9fb62d608176a96244e3415d378046e6b4bbc8a8625a0969a6d39919f0c7c"
     },
     {
       "source": "dataverse",
@@ -878,10 +878,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FQLYIQL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FQLYIQL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 1560,
+      "downloads": 1589,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:53.483986+00:00",
-      "response_sha256": "850411c05c54c8ba9a59dacc7825b6fecb43042d972ae5b45238a8bc32e15064"
+      "fetched_at": "2026-11-30T21:27:31.739043+00:00",
+      "response_sha256": "b78db69d6f69ae57a007adb57eabdc535c2c724541d94cb4def026bf0ea28816"
     },
     {
       "source": "dataverse",
@@ -893,7 +893,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 315,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:53.722006+00:00",
+      "fetched_at": "2026-11-30T21:27:31.960662+00:00",
       "response_sha256": "ad2c94939a860614c5e582b8174393652830137ff25f70bf2f5c64e2e692137a"
     },
     {
@@ -904,10 +904,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FSBF7DP",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FSBF7DP",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 274,
+      "downloads": 295,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:53.931938+00:00",
-      "response_sha256": "d90124c4b3aa690d40a2aea1c3becb3d83c767fbd9b6d26d720258a269f89df5"
+      "fetched_at": "2026-11-30T21:27:32.211367+00:00",
+      "response_sha256": "8c33252fc94da1a271258cb39a40cf23c2489b4335a9587bb18ffef9277839c9"
     },
     {
       "source": "dataverse",
@@ -917,10 +917,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FSMEBXA",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FSMEBXA",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 96,
+      "downloads": 99,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:54.152561+00:00",
-      "response_sha256": "0f312fc33424ab6ba3da85a29ef28e2850630e12e1803d99e86a5239de8bcf5f"
+      "fetched_at": "2026-11-30T21:27:32.450124+00:00",
+      "response_sha256": "8466f479a41301278499fe41bf36f1c3b197edef1fc17fef5ef10716000af8da"
     },
     {
       "source": "dataverse",
@@ -930,10 +930,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FTH0CG8",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FTH0CG8",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 109,
+      "downloads": 121,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:54.370631+00:00",
-      "response_sha256": "b08b23a0b40d7376921d18fcb0e73b9332fbbc6d3c48e794baa165f66a30d805"
+      "fetched_at": "2026-11-30T21:27:32.676383+00:00",
+      "response_sha256": "e5dcc1b58783500df32951cd51a5acd887bb6d0d4b37a134bdb6799eb8603134"
     },
     {
       "source": "dataverse",
@@ -943,10 +943,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FTJZUYL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FTJZUYL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 360,
+      "downloads": 371,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:54.595508+00:00",
-      "response_sha256": "0ac9fff76573ab7330f58194e28792e649128f81e6202aa7d53536494176f5dc"
+      "fetched_at": "2026-11-30T21:27:32.901606+00:00",
+      "response_sha256": "b54ae73ff33cc7693f77fff1f8edb41b8e0702e6458ce632542729c480092973"
     },
     {
       "source": "dataverse",
@@ -956,10 +956,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FTTQZRL",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FTTQZRL",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 343,
+      "downloads": 354,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:54.818768+00:00",
-      "response_sha256": "67d9224fdff0ce8a2efa44ea6e9bfcd9188068d255fa0872e3855c1c4da3db46"
+      "fetched_at": "2026-11-30T21:27:33.122959+00:00",
+      "response_sha256": "7e422ee631f1f53bfcdf59654e4cebcc57408ddbdccef95be3fcb1518b7454cf"
     },
     {
       "source": "dataverse",
@@ -971,7 +971,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 1131,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:55.016965+00:00",
+      "fetched_at": "2026-11-30T21:27:33.374746+00:00",
       "response_sha256": "b10fc5cb2672a46193cd89f5e311ea3995aa56a9702fa6d1236d19425a06b410"
     },
     {
@@ -982,10 +982,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FUL7NYU",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FUL7NYU",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 968,
+      "downloads": 984,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:55.237581+00:00",
-      "response_sha256": "779b95eac7a23ec217dac655be080d02bd91d7c1fd97e48ae573b225c4a6e2e2"
+      "fetched_at": "2026-11-30T21:27:33.610444+00:00",
+      "response_sha256": "4d912708f8bb13c54cd02a53be85d9503f77ebfe578a73aa5e11bb21fa607e47"
     },
     {
       "source": "dataverse",
@@ -995,10 +995,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FUPJDE1",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FUPJDE1",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 476,
+      "downloads": 513,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:55.444248+00:00",
-      "response_sha256": "731d7d03cffbbb8eb5ed207578a206052f7e454a487a1f6c47007279ace71fbb"
+      "fetched_at": "2026-11-30T21:27:33.875533+00:00",
+      "response_sha256": "f9e91c88a089c7f36828c58bd956e5ba325b6d2e38a7539dc92d16d651ff001d"
     },
     {
       "source": "dataverse",
@@ -1008,10 +1008,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FVIV4TS",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FVIV4TS",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 294,
+      "downloads": 296,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:55.665170+00:00",
-      "response_sha256": "13bcfee9bb72ee6c5c2bd358b5bdea5be726d238541d2969027d35c8bdb3fb6f"
+      "fetched_at": "2026-11-30T21:27:34.113331+00:00",
+      "response_sha256": "252b2f70d1ed2dc576e281c21723ae6eb65064de34fa99da98927a58348119a5"
     },
     {
       "source": "dataverse",
@@ -1021,10 +1021,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FVVENE1",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FVVENE1",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 43,
+      "downloads": 46,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:55.863800+00:00",
-      "response_sha256": "3e6b0b1860f20b2bbae6b64b141ea1c550c269950e7cefbe9ff48959fa52f5cb"
+      "fetched_at": "2026-11-30T21:27:34.349114+00:00",
+      "response_sha256": "370d877ba0cb23e1df47fd73302ec7833f7191cdaaeaf0eb40c0e612467fdccf"
     },
     {
       "source": "dataverse",
@@ -1034,10 +1034,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FVZ8DB3",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FVZ8DB3",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 90,
+      "downloads": 94,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:56.069194+00:00",
-      "response_sha256": "9a46c1b2f1a3143783e75613bbacce2644cf4b1ba646ae31227273eeefcbd548"
+      "fetched_at": "2026-11-30T21:27:34.596058+00:00",
+      "response_sha256": "ac03bd9e8d78d312252b393dd4510a4d73926ebd1ed581d31934f61b6155b2cd"
     },
     {
       "source": "dataverse",
@@ -1047,10 +1047,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FW1YJZQ",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FW1YJZQ",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 7477,
+      "downloads": 7507,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:56.316385+00:00",
-      "response_sha256": "fc11283fb19bd6a64b4a316cb21999a99aa49efd4402999a51e5cb3ad7b93064"
+      "fetched_at": "2026-11-30T21:27:34.908552+00:00",
+      "response_sha256": "6376032a4bae647f4ad63ed8a2db38dfbbe6d1621f1edd779d57638933e47895"
     },
     {
       "source": "dataverse",
@@ -1060,10 +1060,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FWZGJBM",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FWZGJBM",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 3832,
+      "downloads": 3914,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:56.633731+00:00",
-      "response_sha256": "099e79335672cb902bad48cddbae29cec1251e4483908156b9583002fa5c5bf3"
+      "fetched_at": "2026-11-30T21:27:35.306048+00:00",
+      "response_sha256": "0075c2b157748c11973d81ae1e6a98b5ae8f0a7d775600c39949e8a611282b82"
     },
     {
       "source": "dataverse",
@@ -1075,7 +1075,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 66,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:56.855604+00:00",
+      "fetched_at": "2026-11-30T21:27:35.527527+00:00",
       "response_sha256": "86899a7fafac71e41f9d0194548e8344514042906b4bb0d8d2a946ede66de508"
     },
     {
@@ -1086,10 +1086,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FXUV6G2",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FXUV6G2",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 285,
+      "downloads": 287,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:57.074084+00:00",
-      "response_sha256": "15c67446b2f9af87697883bd3faf43083743550700734f0830479244d29ebe3e"
+      "fetched_at": "2026-11-30T21:27:35.746093+00:00",
+      "response_sha256": "308a026cadb144f280512cc4b63095f822c6ba16b85a3ab11636b84b594b9b7a"
     },
     {
       "source": "dataverse",
@@ -1099,10 +1099,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FXVT1W2",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FXVT1W2",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 3415,
+      "downloads": 3575,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:57.330308+00:00",
-      "response_sha256": "eb31dbf4b3b6dfb35cef1a2e34578f6f795cc907ab8c5060e6f35e981d20c9cf"
+      "fetched_at": "2026-11-30T21:27:36.050248+00:00",
+      "response_sha256": "2f7f68feb6fef04a67f777f869ef1ddce970f5726ba35b75deb648a0a47ea4f4"
     },
     {
       "source": "dataverse",
@@ -1112,10 +1112,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FYHWCDC",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FYHWCDC",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 1469,
+      "downloads": 1476,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:57.575182+00:00",
-      "response_sha256": "832a5ded9658b18fa7073223e32b9988ab0e329ce7db8368e41b5ac045c227d5"
+      "fetched_at": "2026-11-30T21:27:36.329639+00:00",
+      "response_sha256": "cc5b6595fa1c1eaa5455855b2619aa0a6c19abdce12932a12a7b80ca173faee6"
     },
     {
       "source": "dataverse",
@@ -1127,7 +1127,7 @@
       "coverage": "File downloads, all versions, including before Make Data Count",
       "downloads": 23,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:57.781304+00:00",
+      "fetched_at": "2026-11-30T21:27:36.541887+00:00",
       "response_sha256": "12b6ed7e8f028db621db365ac1dcddcd524d379cedc2e9979ffff7147ae03c93"
     },
     {
@@ -1138,10 +1138,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FZHF9WC",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FZHF9WC",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 7908,
+      "downloads": 8249,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:58.097744+00:00",
-      "response_sha256": "a7258eeb2d61cb4322b2a44e67bda911bc9efdbec6786013c4fda429728f0b92"
+      "fetched_at": "2026-11-30T21:27:36.936730+00:00",
+      "response_sha256": "c36a831f00174593ffcb00033d102578d89ee472c1517b5c9f0b571f1d5b6f81"
     },
     {
       "source": "dataverse",
@@ -1151,10 +1151,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FZNAKK6",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FZNAKK6",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 553,
+      "downloads": 567,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:58.343457+00:00",
-      "response_sha256": "207d0fbbd28e8da6302d5d7ef61a6a77f0f876e95e35df4f5134d5bd030391d4"
+      "fetched_at": "2026-11-30T21:27:37.191540+00:00",
+      "response_sha256": "021038a6317e56a2fc190a3681b9759f828c202e2a8c0ccb530d4408ae366d13"
     },
     {
       "source": "dataverse",
@@ -1164,10 +1164,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FZXMVTJ",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FZXMVTJ",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 319,
+      "downloads": 325,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:58.564349+00:00",
-      "response_sha256": "35753efebd180d0e908eeaa271ea34e375290275b121d54baa5c85b669c51026"
+      "fetched_at": "2026-11-30T21:27:37.441180+00:00",
+      "response_sha256": "de80c230ad2c550ec29674551f9a61bf006344cd9cfc90af6f4162eb5f1a1d39"
     },
     {
       "source": "dataverse",
@@ -1177,10 +1177,10 @@
       "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FZXTQ7V",
       "page": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FZXTQ7V",
       "coverage": "File downloads, all versions, including before Make Data Count",
-      "downloads": 1369,
+      "downloads": 1396,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:58.783423+00:00",
-      "response_sha256": "7a9e149feb88e7f8a66b85466ce4a88b1f6c819a8ce5978e635be82f6fbe4eb1"
+      "fetched_at": "2026-11-30T21:27:37.702750+00:00",
+      "response_sha256": "31392489cb76a3d5499ae04f12bb4e159a9274fdf3c9748d77e7437603eb59e2"
     },
     {
       "source": "huggingface",
@@ -1190,10 +1190,10 @@
       "url": "https://huggingface.co/api/datasets/soodoku/archive-news?expand%5B%5D=downloadsAllTime",
       "page": "https://huggingface.co/datasets/soodoku/archive-news",
       "coverage": "All-time downloads; one per IP per 5-minute window",
-      "downloads": 360,
+      "downloads": 361,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:58.886627+00:00",
-      "response_sha256": "32cc8c8b5e334542325b23e88a7ae90c1df9f3fabdf14d80bc1c6b50662ffa50"
+      "fetched_at": "2026-11-30T21:27:37.852120+00:00",
+      "response_sha256": "8f89e4e26114aa3ca667c33c0e4ab24042fac0f1363c890cbe3f116ea47402da"
     },
     {
       "source": "huggingface",
@@ -1203,10 +1203,10 @@
       "url": "https://huggingface.co/api/datasets/soodoku/local-reservations?expand%5B%5D=downloadsAllTime",
       "page": "https://huggingface.co/datasets/soodoku/local-reservations",
       "coverage": "All-time downloads; one per IP per 5-minute window",
-      "downloads": 683,
+      "downloads": 695,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:59.005296+00:00",
-      "response_sha256": "55f87d49b47dc5e45562b5264d2758cc3ae063a8e30b8435716e3d6e9b9eda71"
+      "fetched_at": "2026-11-30T21:27:37.994058+00:00",
+      "response_sha256": "26c17901cee71ad7e7fa17b5aedbdc12c1e2e2d37b02197614df983f6a9da698"
     },
     {
       "source": "huggingface",
@@ -1216,10 +1216,10 @@
       "url": "https://huggingface.co/api/datasets/soodoku/pai?expand%5B%5D=downloadsAllTime",
       "page": "https://huggingface.co/datasets/soodoku/pai",
       "coverage": "All-time downloads; one per IP per 5-minute window",
-      "downloads": 432,
+      "downloads": 486,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:15:59.125907+00:00",
-      "response_sha256": "156e8e337291e91d64104a5988149a2cbf8e12ea61d7d35e77f603f297de011c"
+      "fetched_at": "2026-11-30T21:27:38.138423+00:00",
+      "response_sha256": "f83d6b963636e3f7d1081b14817970ad528ad41400873fa03de92376a4ac5682"
     },
     {
       "source": "zenodo",
@@ -1231,8 +1231,8 @@
       "coverage": "Downloads across all versions",
       "downloads": 164,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:00.120665+00:00",
-      "response_sha256": "46ef39c7138fba739d0a50a176953ae8c638860af7677d5fd3123e157f911d99"
+      "fetched_at": "2026-11-30T21:27:39.267135+00:00",
+      "response_sha256": "2ca1c8e03148b4359af18ad8f71f22bb9be57becbe80a0ab365ffd50f65bae19"
     },
     {
       "source": "zenodo",
@@ -1242,10 +1242,10 @@
       "url": "https://zenodo.org/api/records/21943908",
       "page": "https://zenodo.org/records/21943908",
       "coverage": "Downloads across all versions",
-      "downloads": 718,
+      "downloads": 737,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:01.394857+00:00",
-      "response_sha256": "33cbc278b7bea4478194cd396832741cb730cb3d47eff08bffa75017563643e5"
+      "fetched_at": "2026-11-30T21:27:40.671265+00:00",
+      "response_sha256": "3a7f3bf00190a314f6e3310d22af63ac317dad4e8c9a273ecf9142758fb0321f"
     },
     {
       "source": "zenodo",
@@ -1255,10 +1255,10 @@
       "url": "https://zenodo.org/api/records/22772026",
       "page": "https://zenodo.org/records/22772026",
       "coverage": "Downloads across all versions",
-      "downloads": 430,
+      "downloads": 451,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:02.467343+00:00",
-      "response_sha256": "6738e9ed476ee5f79e7607753f24ebcba0cba2f2d378c8dab5eaeab9b5bf2a15"
+      "fetched_at": "2026-11-30T21:27:42.101131+00:00",
+      "response_sha256": "abdef41b62d771a438e2b82af4d7c4f83c81fbe50b28612b52116703628e64fa"
     },
     {
       "source": "zenodo",
@@ -1268,10 +1268,10 @@
       "url": "https://zenodo.org/api/records/22852473",
       "page": "https://zenodo.org/records/22852473",
       "coverage": "Downloads across all versions",
-      "downloads": 566,
+      "downloads": 578,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:04.449939+00:00",
-      "response_sha256": "c35d6b926b8a1343e9890cdb646e98bd122a446fbd463d1331b1695699feb9dd"
+      "fetched_at": "2026-11-30T21:27:43.585916+00:00",
+      "response_sha256": "c4af21e31be6109a44c2c1a33fa2b3a4700e04ca6139b9c3c98665c01fb6e5a4"
     },
     {
       "source": "zenodo",
@@ -1281,10 +1281,10 @@
       "url": "https://zenodo.org/api/records/23092131",
       "page": "https://zenodo.org/records/23092131",
       "coverage": "Downloads across all versions",
-      "downloads": 200,
+      "downloads": 234,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:05.539100+00:00",
-      "response_sha256": "92803ab80abf459cc52174d7877d9933c8c9b544ec6508132bef30a1e164067c"
+      "fetched_at": "2026-11-30T21:27:44.816428+00:00",
+      "response_sha256": "cc5dee935e7cc6f7e4ecaabef5fbefa691b506b9b8aa0b09352d24a3702dc3e9"
     },
     {
       "source": "zenodo",
@@ -1294,10 +1294,10 @@
       "url": "https://zenodo.org/api/records/24264197",
       "page": "https://zenodo.org/records/24264197",
       "coverage": "Downloads across all versions",
-      "downloads": 32,
+      "downloads": 87,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:06.517207+00:00",
-      "response_sha256": "2d3ade797c4d702cb1d2b52f75f7a5d5a2fee100fc872352e401b143421cb542"
+      "fetched_at": "2026-11-30T21:27:45.920530+00:00",
+      "response_sha256": "534dbb856368353a355b6a8f9dd8a384089e52bb00ba4bd492f4849f140ae537"
     },
     {
       "source": "zenodo",
@@ -1307,28 +1307,15 @@
       "url": "https://zenodo.org/api/records/24395870",
       "page": "https://zenodo.org/records/24395870",
       "coverage": "Downloads across all versions",
-      "downloads": 29,
+      "downloads": 58,
       "status": "ok",
-      "fetched_at": "2026-11-23T20:16:07.676579+00:00",
-      "response_sha256": "19bb803116a2736d68edea1717e61e4403577b7c90242908e8297b319458be1e"
+      "fetched_at": "2026-11-30T21:27:46.980448+00:00",
+      "response_sha256": "aea48a5a30d0d75ed544f6a6a17575385b36818ca29179fcf9c7eff2c645f14b"
     }
   ],
   "discovery": {
     "complete": true,
-    "added": [
-      {
-        "source": "zenodo",
-        "id": "24264197",
-        "title": "Haryana village elections: gram panchayat heads and ward members, 2000\u20132022",
-        "note": ""
-      },
-      {
-        "source": "zenodo",
-        "id": "24395870",
-        "title": "ECI candidate photos: 2024 Lok Sabha and state assemblies, November 2023 to May 2026",
-        "note": ""
-      }
-    ],
+    "added": [],
     "rejected": [
       {
         "source": "dataverse",
