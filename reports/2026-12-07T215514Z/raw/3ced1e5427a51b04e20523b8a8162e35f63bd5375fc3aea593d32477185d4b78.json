@@ -1,0 +1,8 @@
+{
+  "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/download/count?includeMDC=true&persistentId=doi%3A10.7910%2FDVN%2FTTQZRL",
+  "fetched_at": "2026-12-07T21:56:08.485671+00:00",
+  "sha256": "28e2a8d2aec1e47685e215e08dd57d55026c8b798278b3dfbcbc281007f4dcb4",
+  "content_type": "application/json;charset=UTF-8",
+  "server_date": "Mon, 07 Dec 2026 21:56:08 GMT",
+  "body": "{\"id\":3052124,\"downloadCount\":364}"
+}
